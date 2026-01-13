@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catering</title>
+
+    <!-- Vincular Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Vincular iconos de FontAwesome para las redes sociales -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+    <!-- Vincular CSS -->
+    <link rel="stylesheet" href="estilos/style1.css">
+</head>
+<body>
+
+    <!-- Sección de encabezado y barra de navegación con fondo1.jpg -->
+    <header class="hero-section" style="background-image: url('recursos/imagenes/fondo2.jpg'); background-size: cover; color: white;">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center pt-4">
+                <a href="#acerca-de" class="btn btn-light">Acerca de nosotros</a>
+                <div class="text-center">
+                    <img src="recursos/imagenes/logo.webp" alt="Logo Dúnamai Catering" class="img-fluid" style="max-width: 200px;">
+                </div>
+                <div>
+<a href="https://www.facebook.com/share/1B6wR5MYGv/" target="_blank" class="btn btn-light me-2">
+    <i class="fab fa-facebook"></i>
+</a>
+<a href="https://www.instagram.com/jenskyct?igsh=NGV0NzlzNW1iZTVm" target="_blank" class="btn btn-light me-2">
+    <i class="fab fa-instagram"></i>
+</a>
+
+<a href="contacto.html#contacto" class="btn-cotizacion">Cotización</a>
+
+                </div>
+            </div>
+
+            <hr class="my-4" style="border-color: white;">
+
+            <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+                <div class="container justify-content-center">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="servicios.html#servicios">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="galeria.html#galeria">Galería</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="clientes.html#clientes">Clientes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html#contacto">Contacto</a>
+                        </li>       
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="text-center text-white my-5">
+                <h4>Nutrición de calidad para empresas, con ingredientes de calidad.</h4>
+                <h1>Catering empresarial en Ecuador</h1>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <a href="#acerca-de" class="btn btn-custom m-2">Conoce más sobre nosotros</a>
+            <a href="#servicios" class="btn btn-custom m-2">Explora nuestros servicios</a>
+        </div>
+    </header>
+
+<!-- Sección: Nuestros Servicios -->
+<section id="nuestros-servicios" class="container mt-5">
+    <div class="text-center">
+        <h4>Nuestros Servicios</h4>
+        <h2>Soluciones adaptadas a tu operación, sin perder calidad</h2>
+    </div>
+
+    <div class="row justify-content-center mt-4">
+        <div class="col-md-6 col-lg-3 mb-4">
+            <div class="service-image" id="img1" style="background-image: url('recursos/imagenes/AC.jpg');" onclick="cambiarImagen('img1')"></div>
+        </div> 
+
+        <div class="col-md-6 col-lg-3 mb-4">
+            <div class="service-image" id="img2" style="background-image: url('recursos/imagenes/CO.jpg');" onclick="cambiarImagen('img2')"></div>
+        </div> 
+
+        <div class="col-md-6 col-lg-3 mb-4">
+            <div class="service-image" id="img3" style="background-image: url('recursos/imagenes/MP.jpg');" onclick="cambiarImagen('img3')"></div>
+        </div> 
+
+        <div class="col-md-6 col-lg-3 mb-4">
+            <div class="service-image" id="img4" style="background-image: url('recursos/imagenes/sostenible.jpg');" onclick="cambiarImagen('img4')"></div>
+        </div>
+    </div>
+</section>
+ 
+
+    <!-- Sección Pie de página -->
+    <footer class="bg-dark text-white text-center p-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <h5>Información</h5>
+                    <p><strong>Dirección:</strong><br>Calle falsa 123.</p>
+                    <p><strong>Teléfono:</strong><br>(02)-3001234<br>0912345678</p>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h5>Secciones</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html#inicio">Inicio</a></li>
+                        <li><a href="servicios.html#servicios">Servicios</a></li>
+                        <li><a href="galeria.html#galeria">Galería</a></li>
+                        <li><a href="clientes.html#clientes">Nuestros clientes</a></li>
+                        <li><a href="contacto.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h5>Servicios</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/servicios.html">Alimentación colectiva</a></li>
+                        <li><a href="/servicios.html">Catering operativo</a></li>
+                        <li><a href="/servicios.html">Menú personalizado</a></li>
+                        <li><a href="/servicios.html">Cocina sostenible</a></li>
+                    </ul>
+                </div>      
+
+                <div class="col-md-3 mb-4">
+                    <img src="recursos/imagenes/logo.webp" alt="Logo Dúnamai" class="img-fluid" style="max-width: 150px;">
+                    <p class="mt-3">Catering con esencia natural. Cultivamos lo que servimos para brindarte frescura, sabor y autenticidad en cada evento.</p>
+                    <div>
+                        <a href="#" class="fab fa-facebook fa-2x text-white me-3"></a>
+                        <a href="#" class="fab fa-instagram fa-2x text-white"></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-4" style="border-color: #fff;">
+            <p>&copy; 2026 JenskyCT - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <!-- Script de Bootstrap JS y tu JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/scripts/script1.js"></script>
+</body>
+</html>

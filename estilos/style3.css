@@ -1,0 +1,620 @@
+/* --- Sección 1: Estilos Generales --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Sección 2: Barra de navegación --- */
+.navbar {
+    background-color: transparent;
+}
+
+.navbar-nav {
+    text-align: center;
+}
+
+.nav-link {
+    font-size: 1rem;
+    color: white !important;
+}
+
+.navbar-light .navbar-toggler-icon {
+    color: white;
+}
+
+/* --- Sección 3: Sección principal con imagen de fondo --- */
+.hero-section {
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    height: 100vh;
+}
+
+/* Capa oscura sobre la imagen de fondo */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Color negro con 50% de opacidad */
+    z-index: 1; /* Asegura que la capa oscura esté encima de la imagen pero debajo del texto */
+}
+
+/* Ajustes para el texto */
+.hero-section .container {
+    position: relative;
+    z-index: 2; /* Hace que el contenido del texto esté por encima de la capa oscura */
+}
+
+.hero-section .text-center {
+    position: relative;
+    z-index: 3; /* Asegura que los botones estén por encima de la capa oscura */
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.hero-section h4 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* --- Sección 4: Botones personalizados --- */
+.btn-custom {
+    background-color: #abc250;
+    border: none;
+    color: black;
+    padding: 12px 30px;
+    font-size: 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-custom:hover {
+    background-color: #9bb94a;
+}
+
+.btn-light {
+    color: black;
+    background-color: #fff;
+}
+
+.btn-light:hover {
+    color: #333;
+}
+
+/* --- Sección 5: Iconos de redes sociales --- */
+.fab {
+    font-size: 1.5rem;
+    color: black;
+}
+/* --- FOOTER (importado del primer CSS) --- */
+footer {
+    background-color: #343a40;
+    color: white;
+    padding: 40px 0;
+}
+
+/* Títulos del footer */
+footer h5 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Listas del footer */
+footer ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+footer ul li {
+    margin-bottom: 10px;
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+}
+
+footer ul li a:hover {
+    color: #abc250;
+}
+
+/* Logo del footer */
+footer .img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Iconos redes sociales */
+footer .fab {
+    color: white;
+    margin-right: 20px;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+footer .fab:hover {
+    color: #abc250;
+}
+
+/* Línea divisoria */
+footer .my-4 {
+    border-top: 1px solid #fff;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Layout del footer */
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+footer .col-md-3 {
+    flex: 1;
+    margin-bottom: 20px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    footer .container {
+        text-align: center;
+    }
+
+    footer .col-md-3 {
+        margin-bottom: 20px;
+    }
+}
+
+/* Copyright centrado */
+footer p {
+    text-align: center;
+    width: 100%;
+}
+
+/* --- Sección 6: Control de calidad --- */
+#control-calidad {
+    padding: 60px 0;
+    background-color: #f9f9f9;
+}
+
+/* Título */
+#control-calidad h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Descripción */
+#control-calidad p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* Lista de beneficios */
+#control-calidad ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+#control-calidad ul li {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Botón */
+#control-calidad .btn-custom {
+    background-color: #abc250;
+    border: none;
+    color: black;
+    padding: 12px 30px;
+    font-size: 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+#control-calidad .btn-custom:hover {
+    background-color: #9bb94a;
+}
+
+/* Imagen */
+#control-calidad img {
+    border-radius: 10px;
+    max-width: 100%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Sección 7: Transformación de jornada laboral --- */
+#transformacion {
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    height: 100vh; /* Toma el 100% de la altura de la ventana */
+}
+
+/* Capa oscura sobre la imagen de fondo */
+#transformacion .overlay {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Color negro con opacidad del 40% */
+    z-index: 1;
+}
+
+/* Centrado de texto */
+#transformacion .container {
+    position: relative;
+    z-index: 2; /* Asegura que el texto y el botón estén por encima de la capa oscura */
+}
+
+/* Texto pequeño */
+#transformacion h4 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+/* Texto grande (en dos líneas) */
+#transformacion h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Botón */
+#transformacion .btn-custom {
+    background-color: #abc250;
+    border: none;
+    color: black;
+    padding: 12px 30px;
+    font-size: 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+#transformacion .btn-custom:hover {
+    background-color: #9bb94a;
+}
+
+/* --- Sección 8: Servicios gastronómicos --- */
+#servicios-gastronomicos {
+    padding: 60px 0;
+}
+
+/* Texto pequeño */
+#servicios-gastronomicos h4 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+/* Texto grande en dos líneas */
+#servicios-gastronomicos h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+/* Tarjetas */
+.card {
+    border: none;
+    border-radius: 0; /* Sin bordes redondeados */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-size: cover;
+    background-position: center;
+    min-height: 500px; /* Hace que las tarjetas sean más altas */
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+    display: none; /* Ocultamos la imagen de la tarjeta, ya que usamos fondo */
+}
+
+.card-body {
+    text-align: center;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.4); /* Fondo oscuro para el texto */
+    color: white; /* Color del texto */
+    flex-grow: 1; /* Asegura que el contenido de la tarjeta ocupe el espacio */
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card-text {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+/* Botón personalizado */
+#servicios-gastronomicos .btn-custom {
+    background-color: #abc250;
+    border: none;
+    color: black;
+    padding: 12px 30px;
+    font-size: 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+#servicios-gastronomicos .btn-custom:hover {
+    background-color: #9bb94a;
+}
+
+/* Espaciado de las tarjetas */
+.mb-4 {
+    margin-bottom: 30px;
+}
+
+@media (min-width: 768px) {
+    /* Tarjetas escalonadas: primera fila arriba, segunda fila abajo */
+    .col-md-6.col-lg-3 {
+        margin-top: 0;
+    }
+
+    .col-md-6.col-lg-3:nth-child(even) {
+        margin-top: 30px; /* Escalonar las tarjetas */
+    }
+}
+
+/* --- Sección 9: Empresas que confían en nosotros --- */
+#empresas {
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    height: 100vh; /* Toma el 100% de la altura de la ventana */
+}
+
+/* Capa oscura sobre la imagen de fondo */
+#empresas .overlay {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Color negro con opacidad del 40% */
+    z-index: 1;
+}
+
+/* Centrado de texto */
+#empresas .container {
+    position: relative;
+    z-index: 2; /* Hace que el texto y el botón estén por encima de la capa oscura */
+}
+
+/* Texto pequeño */
+#empresas h4 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+/* Texto grande */
+#empresas h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+/* Botón personalizado */
+#empresas .btn-custom {
+    background-color: #abc250;
+    border: none;
+    color: black;
+    padding: 12px 30px;
+    font-size: 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+#empresas .btn-custom:hover {
+    background-color: #9bb94a;
+}
+
+/* Estilo para los logos de las empresas dentro de la imagen */
+#empresas-lista .logos {
+    position: absolute; /* Posiciona los logos sobre la imagen de fondo */
+    bottom: 20px; /* Ubicamos los logos un poco hacia abajo */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: space-between;
+    width: 80%; /* Los logos ocupan el 80% del ancho */
+}
+
+#empresas-lista .logo-item {
+    text-align: center;
+    width: 18%; /* Cada logo ocupa el 18% del ancho disponible */
+}
+
+#empresas-lista .img-fluid {
+    max-width: 100%;
+    height: auto;
+    filter: grayscale(100%); /* Los logos en escala de grises por defecto */
+    transition: filter 0.3s ease;
+}
+
+#empresas-lista .img-fluid:hover {
+    filter: grayscale(0%); /* Restauramos los colores al pasar el ratón */
+}
+
+/* Ajuste de espaciado */
+.mb-4 {
+    margin-bottom: 30px;
+}
+
+/* --- Sección 10: Galería --- */
+#galeria {
+    padding: 60px 0;
+}
+
+/* Título pequeño */
+#galeria h4 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+/* Título grande en dos líneas */
+#galeria h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* Descripción pequeña */
+#galeria p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Botón personalizado */
+#galeria .btn-custom {
+    background-color: #abc250;
+    border: none;
+    color: black;
+    padding: 12px 30px;
+    font-size: 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+#galeria .btn-custom:hover {
+    background-color: #9bb94a;
+}
+
+/* Galería de imágenes */
+#galeria .row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Imagen de la galería (grande) */
+#galeria .col-12 img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Imágenes pequeñas */
+#galeria .col-6 img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* --- Sección 11: Sección de contacto --- */
+#contacto {
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    height: 100vh; /* Toma el 100% de la altura de la ventana */
+}
+
+/* Capa oscura sobre la imagen de fondo */
+#contacto .overlay {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Color negro con opacidad del 40% */
+    z-index: 1;
+}
+
+/* Centrado de texto */
+#contacto .container {
+    position: relative;
+    z-index: 2; /* Hace que el texto y el botón estén por encima de la capa oscura */
+}
+
+/* Texto pequeño */
+#contacto h4 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+/* Texto grande */
+#contacto h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+/* Botón personalizado */
+#contacto .btn-custom {
+    background-color: #abc250;
+    border: none;
+    color: black;
+    padding: 12px 30px;
+    font-size: 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+#contacto .btn-custom:hover {
+    background-color: #9bb94a;
+}
+/* Contenedor de redes + cotización */
+.redes-cotizacion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Botón Cotización fijo al header */
+.btn-cotizacion {
+    background-color: #556130;
+    color: #ffffff;
+    padding: 8px 18px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 0; /* Rectangular */
+    border: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover */
+.btn-cotizacion:hover {
+    background-color: #6a7a3d;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+

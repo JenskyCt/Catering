@@ -1,0 +1,299 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: transparent;
+}
+
+.navbar-nav {
+    text-align: center;
+}
+
+.nav-link {
+    font-size: 1rem;
+    color: white !important;
+}
+
+.navbar-light .navbar-toggler-icon {
+    color: white;
+}
+
+.hero-section {
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    height: 100vh;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.hero-section h4 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.btn-custom {
+    background-color: #abc250;
+    border: none;
+    color: black;
+    padding: 12px 30px;
+    font-size: 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-custom:hover {
+    background-color: #9bb94a;
+}
+
+.btn-light {
+    color: black;
+    background-color: #fff;
+}
+
+.btn-light:hover {
+    color: #333;
+}
+
+.fab {
+    font-size: 1.5rem;
+    color: black;
+}
+
+footer {
+    background-color: #343a40;
+    color: white;
+    padding: 40px 0;
+}
+
+footer h5 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+footer ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+footer ul li {
+    margin-bottom: 10px;
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+}
+
+footer ul li a:hover {
+    color: #abc250;
+}
+
+footer .img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+
+footer .fab {
+    color: white;
+    margin-right: 20px;
+    transition: color 0.3s ease;
+}
+
+footer .fab:hover {
+    color: #abc250;
+}
+
+footer .my-4 {
+    border-top: 1px solid #fff;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+footer .col-md-3 {
+    flex: 1;
+    margin-bottom: 20px;
+}
+
+footer .col-md-3 h5 {
+    margin-bottom: 15px;
+}
+
+footer .col-md-3 ul {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+footer .col-md-3 ul li {
+    margin-bottom: 10px;
+}
+
+footer .col-md-3 ul li a {
+    color: white;
+}
+
+footer .col-md-3 ul li a:hover {
+    color: #abc250;
+}
+
+@media (max-width: 768px) {
+    footer .container {
+        text-align: center;
+    }
+    footer .col-md-3 {
+        margin-bottom: 20px;
+    }
+}
+
+footer p {
+    text-align: center;
+    width: 100%;
+}
+
+#nuestros-servicios {
+    padding: 60px 0;
+}
+
+#nuestros-servicios h4 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+#nuestros-servicios h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.service-image {
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.service-image {
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 100%;
+    margin-bottom: 20px;
+    transition: background-image 0.5s ease-in-out;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .col-md-6, .col-lg-3 {
+        display: flex;
+        justify-content: center;
+    }
+
+    .service-image {
+        height: 300px;
+        width: 100%;
+    }
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+footer .col-md-3 {
+    flex: 1;
+    margin-bottom: 20px;
+}
+
+footer .col-md-3 h5 {
+    margin-bottom: 15px;
+}
+
+footer .col-md-3 ul {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+footer .col-md-3 ul li {
+    margin-bottom: 10px;
+}
+
+footer .col-md-3 ul li a {
+    color: white;
+}
+
+footer .col-md-3 ul li a:hover {
+    color: #abc250;
+}
+
+@media (max-width: 768px) {
+    footer .container {
+        text-align: center;
+    }
+    footer .col-md-3 {
+        margin-bottom: 20px;
+    }
+}
+
+footer p {
+    text-align: center;
+    width: 100%;
+}
+
+
+
+
+
+        /* Botón Cotización fijo al header */
+    .btn-cotizacion {
+        background-color: #556130;
+        color: #ffffff;
+        padding: 8px 18px;
+        font-size: 0.95rem;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 0; /* Rectangular */
+        border: none;
+        transition: background-color 0.3s ease, transform 0.2s ease;
+    }
